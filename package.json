@@ -25,7 +25,7 @@
 		"typescript": "^5.0.2",
 		"webpack": "^5.76.0",
 		"webpack-cli": "^5.1.4",
-		"webpack-dev-server": "^4.7.4",
+		"webpack-dev-server": "^5.2.6",
 		"@types/json-schema": "^7.0.15",
 		"monaco-yaml": "^5.1.0",
 		"yaml": "^2.3.4",
